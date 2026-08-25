@@ -1,0 +1,15 @@
+{
+  "name": "persistent-priority-queue",
+  "version": "1.0.0",
+  "description": "A file-persisted priority queue (dual min/max binary heaps) exposing insert, extract_min, extract_max, peek, update, delete and is_empty.",
+  "main": "module.js",
+  "scripts": {
+    "test": "node test.js",
+    "start": "node example.js",
+    "clean": "rm -f example-data.json test-data.json test-data.json.tmp"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "license": "MIT"
+}
